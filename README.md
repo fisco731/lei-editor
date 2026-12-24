@@ -4,8 +4,11 @@ Aplikasi Windows untuk memotong momen kill dari rekaman game dan mengubahnya jad
 
 ## Fitur
 - Auto cut momen kill berdasarkan killfeed
+- Nama in-game bisa diisi manual
 - Layout vertikal: scoreboard, killfeed, list pemain, dan HP bar
 - Posisi, ukuran, dan crop elemen bisa diatur
+- Gabung klip jadi satu video
+- Musik latar dengan pengatur volume
 - Preset per server
 - Export mp4/mkv, pakai GPU atau CPU
 - Cek update otomatis
@@ -18,12 +21,13 @@ Taruh di folder yang bisa ditulis (misalnya Documents), karena pengaturan disimp
 ## Cara pakai
 1. Pilih ukuran canvas.
 2. Klik **Pilih video** (mp4, mkv, atau mov).
-3. Klik **START** dan tunggu sampai klip muncul.
+3. Isi nama in-game (boleh dikosongkan), lalu klik **START**.
 4. Centang klip yang mau dipakai, atur durasi dan tampilannya.
-5. Klik **EXPORT**.
+5. Kalau mau, centang **Gabung jadi 1 video** atau pilih musik.
+6. Klik **EXPORT**.
 
 ## Kalau kill tidak terdeteksi
-Pilih **Killfeed** atau **Nama di HP bar**, klik **Pilih area dari video asli**, tandai areanya, lalu klik START lagi.
+Cek nama in-game. Kalau masih gagal, pilih **Killfeed** di "Elemen yang diatur", klik **Pilih area dari video asli**, tandai areanya, lalu klik START lagi.
 
 ## Menjalankan dari source
 Butuh Windows, Python 3.9 ke atas, dan FFmpeg.
